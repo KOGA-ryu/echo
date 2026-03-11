@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	objectVersion = 56;
+	classes = {
+	};
+	archiveVersion = 1;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		101000000000000000000001 /* echo_app.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000001 /* echo_app.swift */; };
+		101000000000000000000002 /* content_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000002 /* content_view.swift */; };
+		101000000000000000000003 /* capture_engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000003 /* capture_engine.swift */; };
+		101000000000000000000004 /* capture_configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000004 /* capture_configuration.swift */; };
+		101000000000000000000005 /* permissions_manager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000005 /* permissions_manager.swift */; };
+		101000000000000000000006 /* recording_session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000006 /* recording_session.swift */; };
+		101000000000000000000007 /* file_writer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000007 /* file_writer.swift */; };
+		101000000000000000000008 /* recording_state.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000008 /* recording_state.swift */; };
+		101000000000000000000009 /* playback_engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000009 /* playback_engine.swift */; };
+		10100000000000000000000A /* speed_controller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000A /* speed_controller.swift */; };
+		10100000000000000000000B /* record_controls_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000B /* record_controls_view.swift */; };
+		10100000000000000000000C /* status_badge_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000C /* status_badge_view.swift */; };
+		10100000000000000000000D /* timeline_view.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000D /* timeline_view.swift */; };
+		10100000000000000000000E /* constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000E /* constants.swift */; };
+		10100000000000000000000F /* errors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10200000000000000000000F /* errors.swift */; };
+		101000000000000000000010 /* logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 102000000000000000000010 /* logger.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		102000000000000000000001 /* echo_app.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = echo_app.swift; sourceTree = "<group>"; };
+		102000000000000000000002 /* content_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = content_view.swift; sourceTree = "<group>"; };
+		102000000000000000000003 /* capture_engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture_engine.swift; sourceTree = "<group>"; };
+		102000000000000000000004 /* capture_configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = capture_configuration.swift; sourceTree = "<group>"; };
+		102000000000000000000005 /* permissions_manager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = permissions_manager.swift; sourceTree = "<group>"; };
+		102000000000000000000006 /* recording_session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = recording_session.swift; sourceTree = "<group>"; };
+		102000000000000000000007 /* file_writer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = file_writer.swift; sourceTree = "<group>"; };
+		102000000000000000000008 /* recording_state.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = recording_state.swift; sourceTree = "<group>"; };
+		102000000000000000000009 /* playback_engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = playback_engine.swift; sourceTree = "<group>"; };
+		10200000000000000000000A /* speed_controller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = speed_controller.swift; sourceTree = "<group>"; };
+		10200000000000000000000B /* record_controls_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = record_controls_view.swift; sourceTree = "<group>"; };
+		10200000000000000000000C /* status_badge_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = status_badge_view.swift; sourceTree = "<group>"; };
+		10200000000000000000000D /* timeline_view.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = timeline_view.swift; sourceTree = "<group>"; };
+		10200000000000000000000E /* constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = constants.swift; sourceTree = "<group>"; };
+		10200000000000000000000F /* errors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = errors.swift; sourceTree = "<group>"; };
+		102000000000000000000010 /* logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = logger.swift; sourceTree = "<group>"; };
+		102000000000000000000011 /* echo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = echo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		103000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		104000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				104000000000000000000002 /* echo */,
+				104000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		104000000000000000000002 /* echo */ = {
+			isa = PBXGroup;
+			children = (
+				104000000000000000000003 /* app */,
+				104000000000000000000004 /* capture */,
+				104000000000000000000005 /* recording */,
+				104000000000000000000006 /* playback */,
+				104000000000000000000007 /* ui */,
+				104000000000000000000009 /* support */,
+			);
+			path = echo;
+			sourceTree = SOURCE_ROOT;
+		};
+		104000000000000000000003 /* app */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000001 /* echo_app.swift */,
+				102000000000000000000002 /* content_view.swift */,
+			);
+			path = app;
+			sourceTree = "<group>";
+		};
+		104000000000000000000004 /* capture */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000003 /* capture_engine.swift */,
+				102000000000000000000004 /* capture_configuration.swift */,
+				102000000000000000000005 /* permissions_manager.swift */,
+			);
+			path = capture;
+			sourceTree = "<group>";
+		};
+		104000000000000000000005 /* recording */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000006 /* recording_session.swift */,
+				102000000000000000000007 /* file_writer.swift */,
+				102000000000000000000008 /* recording_state.swift */,
+			);
+			path = recording;
+			sourceTree = "<group>";
+		};
+		104000000000000000000006 /* playback */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000009 /* playback_engine.swift */,
+				10200000000000000000000A /* speed_controller.swift */,
+			);
+			path = playback;
+			sourceTree = "<group>";
+		};
+		104000000000000000000007 /* ui */ = {
+			isa = PBXGroup;
+			children = (
+				10200000000000000000000B /* record_controls_view.swift */,
+				10200000000000000000000C /* status_badge_view.swift */,
+				10200000000000000000000D /* timeline_view.swift */,
+			);
+			path = ui;
+			sourceTree = "<group>";
+		};
+		104000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				102000000000000000000011 /* echo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		104000000000000000000009 /* support */ = {
+			isa = PBXGroup;
+			children = (
+				10200000000000000000000E /* constants.swift */,
+				10200000000000000000000F /* errors.swift */,
+				102000000000000000000010 /* logger.swift */,
+			);
+			path = support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		105000000000000000000001 /* echo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 108000000000000000000002 /* Build configuration list for PBXNativeTarget "echo" */;
+			buildPhases = (
+				106000000000000000000001 /* Sources */,
+				103000000000000000000001 /* Frameworks */,
+				107000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = echo;
+			productName = echo;
+			productReference = 102000000000000000000011 /* echo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		109000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					105000000000000000000001 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 108000000000000000000001 /* Build configuration list for PBXProject "echo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 104000000000000000000001;
+			productRefGroup = 104000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				105000000000000000000001 /* echo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		107000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		106000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				101000000000000000000001 /* echo_app.swift in Sources */,
+				101000000000000000000002 /* content_view.swift in Sources */,
+				101000000000000000000003 /* capture_engine.swift in Sources */,
+				101000000000000000000004 /* capture_configuration.swift in Sources */,
+				101000000000000000000005 /* permissions_manager.swift in Sources */,
+				101000000000000000000006 /* recording_session.swift in Sources */,
+				101000000000000000000007 /* file_writer.swift in Sources */,
+				101000000000000000000008 /* recording_state.swift in Sources */,
+				101000000000000000000009 /* playback_engine.swift in Sources */,
+				10100000000000000000000A /* speed_controller.swift in Sources */,
+				10100000000000000000000B /* record_controls_view.swift in Sources */,
+				10100000000000000000000C /* status_badge_view.swift in Sources */,
+				10100000000000000000000D /* timeline_view.swift in Sources */,
+				10100000000000000000000E /* constants.swift in Sources */,
+				10100000000000000000000F /* errors.swift in Sources */,
+				101000000000000000000010 /* logger.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		110000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		110000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		110000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = echo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "echo records audio playback for capture and review.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kogaryu.echo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		110000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = echo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "echo records audio playback for capture and review.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kogaryu.echo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		108000000000000000000001 /* Build configuration list for PBXProject "echo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000000000000000000001 /* Debug */,
+				110000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		108000000000000000000002 /* Build configuration list for PBXNativeTarget "echo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000000000000000000003 /* Debug */,
+				110000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 109000000000000000000001 /* Project object */;
+}
