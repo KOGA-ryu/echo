@@ -1,0 +1,6 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserdatad/
+*.xcworkspace/xcuserdata/
+xcuserdata/
